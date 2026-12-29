@@ -1,1 +1,3 @@
-# kosawow020696-sys.github.io
+# Pairelle
+
+Website of the game Pairelle: support, privacy policy and app-ads.txt.
